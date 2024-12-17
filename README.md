@@ -64,7 +64,7 @@ Now that you have the repository on your computer, let's open the folder in VS C
    ```
 
 4. Your changes are saved, but you haven't told Git to track them yet. You'll need to run some terminal commands to do that. Open an integrated terminal in VS Code by selecting **Terminal** > **New Terminal** from the menu.
-5. In the VS Code terminal, run `git status` to see the status of your changes. Notice that `recipe.md` is listed as an untracked file.
+5. In the VS Code terminal, run `git status` to see the status of your changes. Notice that `recipe.md` has been modified and listed either as an untracked file or as changes not staged for commit.
 6. Run `git add recipe.md` to add the changes to the **staging area**.
 7. Run `git status` again. You'll now see `recipe.md` listed under "Changes to be committed".
 8. Run `git commit -m "Write recipe introduction"` to commit the staged changes to the repository with the message "Write recipe introduction".
